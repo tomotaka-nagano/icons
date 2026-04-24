@@ -1,0 +1,34 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="Gnyt2QmMorzWh1loQYj_">
+    <mxGraphModel dx="1178" dy="619" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="0OKrHtWvGD9U5t2lV-6p-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;strokeWidth=5;strokeColor=light-dark(#616161,#EDEDED);" value="" vertex="1">
+          <mxGeometry height="120" width="175" x="145" y="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="0OKrHtWvGD9U5t2lV-6p-59" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;strokeWidth=5;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="40" width="50" x="280" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="0OKrHtWvGD9U5t2lV-6p-53" parent="1" style="sketch=0;html=1;aspect=fixed;strokeColor=none;shadow=0;fillColor=#616161;verticalAlign=top;labelPosition=center;verticalLabelPosition=bottom;shape=mxgraph.gcp2.gear" value="" vertex="1">
+          <mxGeometry height="90" width="90" x="150" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="0OKrHtWvGD9U5t2lV-6p-54" parent="1" style="sketch=0;html=1;aspect=fixed;strokeColor=none;shadow=0;fillColor=#616161;verticalAlign=top;labelPosition=center;verticalLabelPosition=bottom;shape=mxgraph.gcp2.gear" value="" vertex="1">
+          <mxGeometry height="50" width="50" x="250" y="152.5" as="geometry" />
+        </mxCell>
+        <mxCell id="0OKrHtWvGD9U5t2lV-6p-55" parent="1" style="triangle;whiteSpace=wrap;html=1;rounded=1;rotation=-90;strokeColor=#616161;strokeWidth=5;fillColor=#616161;arcSize=1;" value="" vertex="1">
+          <mxGeometry height="15" width="30" x="284" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="0OKrHtWvGD9U5t2lV-6p-56" parent="1" style="triangle;whiteSpace=wrap;html=1;rounded=1;rotation=90;strokeColor=#616161;strokeWidth=5;fillColor=#616161;arcSize=1;" value="" vertex="1">
+          <mxGeometry height="15" width="30" x="284" y="122.5" as="geometry" />
+        </mxCell>
+        <mxCell id="0OKrHtWvGD9U5t2lV-6p-57" parent="1" style="triangle;whiteSpace=wrap;html=1;rounded=1;rotation=-180;strokeColor=#616161;strokeWidth=5;fillColor=#616161;arcSize=1;" value="" vertex="1">
+          <mxGeometry height="15" width="30" x="270" y="107.5" as="geometry" />
+        </mxCell>
+        <mxCell id="0OKrHtWvGD9U5t2lV-6p-58" parent="1" style="triangle;whiteSpace=wrap;html=1;rounded=1;rotation=0;strokeColor=#616161;strokeWidth=5;fillColor=#616161;arcSize=1;" value="" vertex="1">
+          <mxGeometry height="15" width="30" x="300" y="107.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
